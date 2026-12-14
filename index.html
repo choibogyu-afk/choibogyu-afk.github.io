@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>자취생 머니노트 — 전월세·청년월세·중개보수·월세 세액공제 계산기</title>
+  <meta name="description" content="전세 vs 월세 손익 비교, 청년월세·주거급여 자가진단, 알바 주휴수당, 부동산 중개보수, 월세 세액공제까지 2026년 기준으로 계산하는 무료 계산기 모음입니다." />
+  <link rel="canonical" href="https://choibogyu-afk.github.io/" />
+  <meta name="naver-site-verification" content="95353f7724a5fbd214f26b430b984e92f958f71b" />
+  <meta name="google-site-verification" content="p8zw7ALq4JjOvLujsSca4AFZlAbA6MJEn17gzjuKa3E" />
+  <meta name="theme-color" content="#f5f7fb" />
+  <style>
+    :root { color-scheme: light dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 20px 56px;
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+        "Malgun Gothic", "Noto Sans KR", sans-serif;
+      background: #f5f7fb;
+      color: #1f2937;
+      line-height: 1.65;
+    }
+    main { max-width: 640px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 36px; }
+    h1 { font-size: 1.6rem; margin: 0 0 10px; letter-spacing: -0.02em; }
+    header p { margin: 0; color: #5b6472; font-size: 0.95rem; }
+    ul { list-style: none; margin: 0 0 32px; padding: 0; }
+    li { margin-bottom: 12px; }
+    li a {
+      display: block;
+      padding: 18px 20px;
+      background: #fff;
+      border: 1px solid #e3e8f0;
+      border-radius: 14px;
+      text-decoration: none;
+      color: inherit;
+      transition: border-color .15s, transform .15s;
+    }
+    li a:hover { border-color: #3182f6; transform: translateY(-1px); }
+    .name { display: block; font-weight: 700; font-size: 1.02rem; margin-bottom: 4px; }
+    .desc { display: block; color: #5b6472; font-size: 0.9rem; }
+    .cta { text-align: center; margin-bottom: 36px; }
+    .cta a {
+      display: inline-block;
+      padding: 14px 26px;
+      border-radius: 12px;
+      background: #3182f6;
+      color: #fff;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .cta a:hover { background: #1f6feb; }
+    .note { font-size: 0.82rem; color: #8b93a1; text-align: center; margin: 0 0 6px; }
+    .note a { color: #6b7280; }
+    footer { margin-top: 32px; font-size: 0.8rem; color: #8b93a1; text-align: center; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>자취생 머니노트</h1>
+      <p>자취·독립 생활에서 돈이 새는 지점을 직접 계산해 보는 무료 도구 모음입니다.</p>
+    </header>
+
+    <ul>
+      <li>
+        <a href="https://choibogyu-afk.github.io/jachwi-calc-hub/#jeonse">
+          <span class="name">전세 vs 월세 실제 손익 비교기</span>
+          <span class="desc">보증금 기회비용·대출이자·관리비·세액공제까지 반영해 2년 기준으로 더 저렴한 쪽을 계산</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://choibogyu-afk.github.io/jachwi-calc-hub/#support">
+          <span class="name">청년월세 · 주거급여 자가진단기</span>
+          <span class="desc">나이·거주형태·월소득·보증금만으로 월세 지원금과 주거급여 예상 한도 확인 (2026년 기준)</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://choibogyu-afk.github.io/jachwi-calc-hub/#alba">
+          <span class="name">알바 주휴수당 · 실수령액 계산기</span>
+          <span class="desc">시급·근무시간으로 주휴수당과 세후 실수령액을 계산</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://choibogyu-afk.github.io/jachwi-calc-hub/#broker">
+          <span class="name">부동산 중개보수(복비) 상한 계산기</span>
+          <span class="desc">거래금액별 법정 상한요율·한도액·부가세 계산 (2026년 현행 기준)</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://choibogyu-afk.github.io/jachwi-calc-hub/#rentcredit">
+          <span class="name">월세 세액공제 환급액 계산기</span>
+          <span class="desc">총급여와 월세액으로 연말정산 환급액 추정</span>
+        </a>
+      </li>
+    </ul>
+
+    <div class="cta">
+      <a href="https://choibogyu-afk.github.io/jachwi-calc-hub/">계산기 허브 열기</a>
+    </div>
+
+    <p class="note">
+      적용 기준과 출처는 <a href="https://choibogyu-afk.github.io/jachwi-calc-hub/standards.html">계산 기준</a>,
+      계산기가 처음이라면 <a href="https://choibogyu-afk.github.io/jachwi-calc-hub/guide.html">사용 안내</a>를 봐 주세요.
+    </p>
+    <p class="note">
+      글과 계산 예시는 <a href="https://jachwimoneynote.blogspot.com/">자취생 머니노트 블로그</a>에도 정리해 두고 있습니다.
+    </p>
+
+    <footer>© 2026 자취생 머니노트 · 입력한 값은 서버로 전송되지 않습니다.</footer>
+  </main>
+</body>
+</html>
